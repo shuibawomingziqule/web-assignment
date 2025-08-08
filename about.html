@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About · SkyCast</title>
+  <meta name="description" content="Learn what SkyCast is and how it was built." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a class="logo" href="index.html" aria-label="SkyCast Home">SkyCast</a>
+      <button id="menuBtn" aria-expanded="false" aria-controls="menu" aria-label="Open navigation menu">Menu</button>
+      <ul id="menu" class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" aria-current="page">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="content">
+      <h1>About SkyCast</h1>
+      <p>SkyCast is a simple weather app built from scratch with HTML, CSS, and JavaScript. It focuses on clarity, speed, and accessibility—so you can get the forecast without noise or clutter.</p>
+      <ul>
+        <li><strong>Data source:</strong> <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a> (no API key required)</li>
+        <li><strong>Accessibility:</strong> semantic regions, ARIA live updates, keyboard-friendly navigation, visible focus</li>
+        <li><strong>Responsive design:</strong> mobile menu, adaptive grid for forecast cards</li>
+        <li><strong>Interactivity:</strong> event listeners for the menu and search form, plus network requests via <code>fetch</code></li>
+      </ul>
+      <p>If you have feedback or spot a bug, feel free to reach out and I’ll iterate on it.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer"><p>© 2025 SkyCast · by Yuting Deng</p></footer>
+  <script src="script.js" defer></script>
+</body>
+</html>

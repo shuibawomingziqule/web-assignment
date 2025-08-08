@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SkyCast · Live Weather & 5-Day Forecast</title>
+  <meta name="description" content="SkyCast helps you quickly check live conditions and a five-day forecast for any city. Clean, responsive, and accessible." />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a class="logo" href="index.html" aria-label="SkyCast Home">SkyCast</a>
+      <button id="menuBtn" aria-expanded="false" aria-controls="menu" aria-label="Open navigation menu">Menu</button>
+      <ul id="menu" class="nav-links">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" role="banner" aria-label="Search weather">
+      <h1>Check the weather in seconds</h1>
+      <p>Type a city name and see current conditions plus a five-day outlook.</p>
+
+      <form id="searchForm" class="search" novalidate>
+        <label for="city">City name</label>
+        <div class="search-row">
+          <input id="city" name="city" type="text" placeholder="e.g., Calgary / Tokyo / London" required aria-required="true">
+          <button type="submit" id="searchBtn">Search</button>
+        </div>
+        <p id="formError" class="error" aria-live="assertive"></p>
+      </form>
+    </section>
+
+    <section class="results" aria-label="Results">
+      <h2 class="visually-hidden">Weather Results</h2>
+
+      <div id="locationInfo" class="location" aria-live="polite"></div>
+
+      <div id="current" class="current card" aria-live="polite"></div>
+
+      <div>
+        <h3>5-Day Forecast</h3>
+        <div id="forecast" class="forecast-grid" role="list" aria-live="polite"></div>
+      </div>
+
+      <div class="video">
+        <div class="video-wrapper">
+          <iframe
+            src="https://www.youtube.com/embed/PVdwKiTcJNs"
+            title="How weather forecasts work (example video)"
+            loading="lazy"
+            allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 SkyCast · by Yuting Deng · Data: <a href="https://open-meteo.com/">Open-Meteo</a></p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
